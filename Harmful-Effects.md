@@ -46,3 +46,28 @@ Medical Curable: Yes
 ### Cure 
 * This effect cannot be cured by Milk! 
 * It can be cured by medical items, such as the Honey Bottle, Herbal Antibiotics, or Antibiotics.
+
+---
+
+![Active Decay](https://lh4.googleusercontent.com/XpUWkGkgkcTXwX3zdkLdUNaetHyQ-1IGuWgIYeP_JeBVeex8VJT1bANZTvquyFTzmYI8fSF_S1n5C9SA-Y5fl2wOdJ5WyNST-tUUBllfHBwtiQ3MgNye8Ua9VkTyeWHXE-DqEolz7NY=w1280)
+## Active Decay
+Type: Harmful
+
+ID: electros_powercraft:active_decay
+
+Milk Curable: No
+
+Medical Curable: Yes
+
+### Information
+* Mild Decay is a Stage 2 Infection, the mid-level. 
+* You're most likely to get this effect when attacked by the Husk if you already have the Mild Decay.
+
+### Disadvantages
+* It'll drain your Hunger Bar moderately faster (faster than the [Mild Decay](https://sites.google.com/view/electros-powercraft-wiki/status-effects/harmful-effects/mild-decay?authuser=0)), and it may drain faster than before, the higher the potency.
+* You'll take damage if your Hunger Bar is 3 or lower.
+* If killed by this effect, it'll spawn a Zombified Human that wears armor you wore and a sword if you have one.
+
+### Cure
+* This effect cannot be cured by Milk!
+* It can be cured by medical items, which can be the Herbal Antibiotics or the Antibiotics.

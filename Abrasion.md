@@ -1,4 +1,4 @@
-![](https://lh5.googleusercontent.com/e_3nXooh9PotnkeJ_riorXlc7JI9bW5nc82CNqbTq0Z4enp8CPhYFD1KLDwfJsfk7svLDtGIDyzrModKBq2d5IrNwjsf7heG8jYPQ_KjEVJmBP0Ey3HTwvv5ZZdN3rBIJHYK4BJnBmc=w1280)
+![Abrasion](https://lh5.googleusercontent.com/e_3nXooh9PotnkeJ_riorXlc7JI9bW5nc82CNqbTq0Z4enp8CPhYFD1KLDwfJsfk7svLDtGIDyzrModKBq2d5IrNwjsf7heG8jYPQ_KjEVJmBP0Ey3HTwvv5ZZdN3rBIJHYK4BJnBmc=w1280)
 # Abrasion
 Type: Harmful
 

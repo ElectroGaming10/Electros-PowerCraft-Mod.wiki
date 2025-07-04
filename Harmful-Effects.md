@@ -22,6 +22,33 @@ Medical Curable: Yes
 * This effect cannot be cured by Milk! 
 * It can be cured by a medical item, which is the First Aid Bandage.
 
+---
+
+![Deep Laceration](https://lh4.googleusercontent.com/o5evVtHMFjl9isCNzy9ljqKrj5f3Lphp8THTS92G7Zt4xs6Ke20AyNGluiiIIsvT5lZFiqyP_fWh0SeU2g_imWCvtpQOqSeSGTliGvGcVbVI8v23_L6P_jpRQArv5xwxiT35odhCAog=w1280)
+## Deep Laceration
+Type: Harmful
+
+ID: electros_powercraft:laceration
+
+Milk Curable: No
+
+Medical Curable: Yes
+
+### Information
+* Deep Laceration is a deep wound injury effect. 
+* You can likely get this when attacked by any Zombies, Spiders, Evoker Fangs, or Sword/Axe Handed Entities. 
+* The timer duration and the chances of getting this effect are scaled by the difficulty. 
+* The timer duration can be higher if you are hit by a sword or an axe from an entity. 
+* You're now likely to get the Bleeding effect if you continue getting attacked by those entities.
+
+### Cure 
+* This effect cannot be cured by Milk! 
+* It can be cured by a medical item, which is the Sewing Kit.
+
+### Disadvantages
+* When getting this effect, your Max HP will be lowered by 25%.
+* You're likely to get the Bleeding effect if you continue getting attacked by any Zombies, Spiders, Evoker Fangs, or Sword/Axe Handed Entities.
+
 # Infections
 
 ![Mild Decay](https://lh5.googleusercontent.com/XB2TjFXdpLUYHqPK2x3jT6TKhPt8HOcK5sjuPR-OivA1Sz6kojQf7CbCm8AYRoH7bh-gTLITqZTTnApg69CLHrz-Bg69hvBQiM9c34NC-qLXM2UgujjlCYgkni7rabiuURipJ6Lp-J4=w1280)
